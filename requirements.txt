@@ -1,0 +1,18 @@
+# AutoApply Agent — Dependencies
+
+# Core: AI-powered browser automation
+browser-use>=0.2.0
+
+# LLM Providers (both installed, use one at a time)
+langchain-google-genai>=2.1.0
+langchain-anthropic>=0.3.0
+
+# Browser engine
+playwright>=1.40.0
+
+# PDF text extraction from CV
+pypdf>=4.0.0
+
+# LangChain core
+langchain>=0.3.0
+langchain-core>=0.3.0

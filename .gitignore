@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# User data (NEVER commit these)
+my_profile/config.json
+my_profile/cv.pdf
+
+# Logs
+applications.csv
+agent_log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
